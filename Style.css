@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solver Matriz 3x4 - Fracciones</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Resolver Matriz 3x4 - Con Fracciones</h1>
+
+<div class="matriz">
+    <!-- FILA 1 -->
+    <div class="fila">
+        <input id="e11" type="text" placeholder="a11">
+        <input id="e12" type="text" placeholder="a12">
+        <input id="e13" type="text" placeholder="a13">
+        <input id="e14" type="text" placeholder="R1">
+    </div>
+    <!-- FILA 2 -->
+    <div class="fila">
+        <input id="e21" type="text" placeholder="a21">
+        <input id="e22" type="text" placeholder="a22">
+        <input id="e23" type="text" placeholder="a23">
+        <input id="e24" type="text" placeholder="R2">
+    </div>
+    <!-- FILA 3 -->
+    <div class="fila">
+        <input id="e31" type="text" placeholder="a31">
+        <input id="e32" type="text" placeholder="a32">
+        <input id="e33" type="text" placeholder="a33">
+        <input id="e34" type="text" placeholder="R3">
+    </div>
+    <button onclick="resolver()">Resolver Matriz</button>
+</div>
+
+<div id="resultado"></div>
+
+<script>
+// Aquí dejas toda tu clase Fraccion y funciones resolver() y mostrarMatriz()
+// ... el mismo JS que ya tenías ...
+</script>
+
+</body>
+</html>
